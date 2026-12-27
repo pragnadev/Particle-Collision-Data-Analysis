@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw CERN datasets (large binary files)
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed datasets (regenerate with `python src/analysis.py`)
+data/processed/*
+!data/processed/.gitkeep
+
+# System files
+.DS_Store
+
+# Environment variables
+.env

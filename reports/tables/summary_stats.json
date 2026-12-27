@@ -1,0 +1,98 @@
+{
+  "input_file": "data/raw/data_A.2lep.root",
+  "total_events": 668152,
+  "total_leptons": 1339882,
+  "lepton_flavour_counts": {
+    "Electron": 684503,
+    "Muon": 655379
+  },
+  "lepton_charge_counts": {
+    "1": 671296,
+    "-1": 668586
+  },
+  "multiplicity_counts": {
+    "2": 664613,
+    "3": 3500,
+    "4": 39
+  },
+  "baseline_events": 393869,
+  "baseline_fraction": 0.5894901160215041,
+  "baseline_by_channel": {
+    "mumu": 209480,
+    "ee": 184389
+  },
+  "baseline_mean_mll_gev": 90.29509407644593,
+  "baseline_std_mll_gev": 3.4663243719908996,
+  "baseline_mean_ptll_gev": 21.934650494815003,
+  "diagnostics": {
+    "n_events": 668152,
+    "n_leptons": 1339882,
+    "tree_key": "mini;1",
+    "num_branches": 81,
+    "min_leptons_per_event": 2,
+    "max_leptons_per_event": 4,
+    "median_lepton_pt_input": 39053.5078125,
+    "assumed_input_units": "MeV"
+  },
+  "figures": [
+    "reports/figures/lepton_multiplicity.png",
+    "reports/figures/lepton_flavour_charge.png",
+    "reports/figures/lepton_kinematics.png",
+    "reports/figures/dilepton_mass.png",
+    "reports/figures/dilepton_met_kinematics.png",
+    "reports/figures/event_channels.png",
+    "reports/figures/z_mass_by_channel.png",
+    "reports/figures/jets_met.png",
+    "reports/figures/selection_cutflow.png"
+  ],
+  "cutflow": [
+    {
+      "step": "All events",
+      "events_passing": 668152,
+      "fraction_of_all": 1.0,
+      "efficiency_vs_previous": 1.0
+    },
+    {
+      "step": "Exactly 2 leptons",
+      "events_passing": 664613,
+      "fraction_of_all": 0.9947033010452712,
+      "efficiency_vs_previous": 0.9947033010452712
+    },
+    {
+      "step": "Opposite-sign pair",
+      "events_passing": 639617,
+      "fraction_of_all": 0.9572926519714077,
+      "efficiency_vs_previous": 0.9623901428350032
+    },
+    {
+      "step": "Same-flavour pair (ee / mumu)",
+      "events_passing": 613341,
+      "fraction_of_all": 0.9179662711478825,
+      "efficiency_vs_previous": 0.9589191656882166
+    },
+    {
+      "step": "Both leptons tight ID",
+      "events_passing": 508514,
+      "fraction_of_all": 0.761075324177732,
+      "efficiency_vs_previous": 0.8290885494366103
+    },
+    {
+      "step": "Leading pT>25, subleading pT>20 GeV",
+      "events_passing": 452687,
+      "fraction_of_all": 0.6775209832493205,
+      "efficiency_vs_previous": 0.8902154119650589
+    },
+    {
+      "step": "|eta|<2.5 for both leptons",
+      "events_passing": 452687,
+      "fraction_of_all": 0.6775209832493205,
+      "efficiency_vs_previous": 1.0
+    },
+    {
+      "step": "80<mll<100 GeV",
+      "events_passing": 393869,
+      "fraction_of_all": 0.5894901160215041,
+      "efficiency_vs_previous": 0.8700691647871487
+    }
+  ]
+}

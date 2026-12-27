@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+uproot
+awkward
+vector
+hist
+jupyter
+ipykernel
